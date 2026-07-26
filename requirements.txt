@@ -1,0 +1,2 @@
+# Development dependencies for PySpark project
+pyspark>=3.5.0

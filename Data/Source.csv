@@ -1,0 +1,7 @@
+user_id,product_id,category,price,base_price,status,amount,region,priority,old_name
+101,P001,Electronics,55000,55000,Completed,55000,North,High,Phone
+102,P002,Furniture,12000,12000,Pending,12000,South,Low,Chair
+103,P003,Electronics,25000,25000,Completed,25000,West,Medium,Laptop
+104,P004,Clothing,2000,2000,Completed,2000,North,High,Tshirt
+105,P005,Electronics,18000,18000,Cancelled,18000,East,Low,Tablet
+106,P006,Electronics,32000,32000,Completed,32000,North,High,Monitor
